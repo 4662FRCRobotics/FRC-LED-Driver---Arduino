@@ -1,0 +1,5 @@
+{
+    "board": "arduino:avr:uno",
+    "sketch": "src\\FRC_LED_Driver\\FRC_LED_Driver.ino",
+    "programmer": "arduinoisp"
+}
